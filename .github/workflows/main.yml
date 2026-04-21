@@ -1,0 +1,17 @@
+name: Trigger on Main Push
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Say Hello
+        run: echo "Machii, main branch-ku push aana odane workflow run aagiduchu 🚀"
